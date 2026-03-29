@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/ckan/:path*",
+      "destination": "https://data.chhs.ca.gov/api/3/action/:path*"
+    }
+  ]
+}

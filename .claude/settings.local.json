@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"\\\\.\\(css|scss|less|json\\)$\")",
+      "Bash(npm run:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5174)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s -w \"\\\\n%{http_code}\" \"https://data.chhs.ca.gov/api/3/action/datastore_search?resource_id=7aed8063-cea7-4367-8651-c81643164ae0&filters=%7B%22FACILITY_CITY%22%3A%22SACRAMENTO%22%7D&limit=5\")",
+      "Bash(curl -s \"https://data.chhs.ca.gov/api/3/action/datastore_search?resource_id=7aed8063-cea7-4367-8651-c81643164ae0&limit=1\")",
+      "Bash(curl -s \"https://data.chhs.ca.gov/api/3/action/datastore_search?resource_id=7aed8063-cea7-4367-8651-c81643164ae0&filters=%7B%22facility_city%22%3A%22SACRAMENTO%22%7D&limit=2\")",
+      "Bash(curl -s \"https://data.chhs.ca.gov/api/3/action/package_show?id=ccl-facilities\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(f''''{r[\"\"id\"\"]} | {r[\"\"name\"\"]} | {r.get\\(\"\"description\"\",\"\"\"\"\\)[:80]}''''\\) for r in d[''''result''''][''''resources'''']]\")",
+      "Bash(curl -s \"https://data.chhs.ca.gov/api/3/action/datastore_search?resource_id=7115b4ae-4f70-463c-975f-192bd32fa826&limit=1\")",
+      "Bash(node -e \"const d=require\\(''''fs''''\\).readFileSync\\(0,''''utf8''''\\); const j=JSON.parse\\(d\\); console.log\\(JSON.stringify\\(j, null, 2\\).substring\\(0, 2000\\)\\)\")"
+    ]
+  }
+}
